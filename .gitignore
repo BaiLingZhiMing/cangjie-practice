@@ -1,0 +1,4 @@
+*.exe
+*.cjo
+*.o
+out.txt
